@@ -40,15 +40,3 @@ Talk to Nilo, ask questions, and let it help with your files, calendar, email an
 
 - A Mac with Apple Silicon (M1 or newer)
 - macOS 14 Sonoma or newer (Apple Intelligence needs macOS 26+)
-
-- [Setup guide](Docs/SETUP.md): API keys, accounts and macOS permissions
-- [Security](Docs/SECURITY.md): how permissions are enforced
-- [Plugins](Docs/PLUGINS.md): add your own tools
-- [Updates](Docs/UPDATES.md): how releases and in-app updates work
-- [Smart home](Docs/SMART_HOME.md): connecting smart home devices
-- [Features](Docs/FEATURES.md): what has been tested and what has not
-- [Changelog](CHANGELOG.md): what changed in each version
-
-## License
-
-[MIT](LICENSE)
