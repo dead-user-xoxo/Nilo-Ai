@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Resources/Art/icon_1024.png" width="128" alt="Nilo Ai icon">
+<img src="icon_1024.png" width="128" alt="Nilo Ai icon">
 
 # Nilo Ai
 
