@@ -22,14 +22,11 @@ Talk to Nilo, ask questions, and let it help with your files, calendar, email an
 - **You stay in charge.** Every action follows a permission system enforced in code: ask first, custom rules, or full access. Destructive actions always ask. Every action is logged, and an emergency stop is one click away.
 - **A Home page that shows your Mac at a glance.** Ask Nilo from the top of the page, then see weather from your Mac's exact location, plus system performance, storage, network, calendar, notifications and the live status of each AI provider. Choose which cards you want and their order.
 - **Timers and a scratchpad.** Say or type "set a timer for 10 minutes called pasta", and keep quick notes in an encrypted scratchpad.
-- **Quick to use from the keyboard.** Type `/` in a chat for commands, or open the command palette to jump anywhere or ask a question.
-- **Fits where you live.** Nilo Ai picks up your country, language, units (°C/°F, mph/km/h) and 12/24-hour clock from your Mac and replies in your language. You can change any of them in **Settings → Language & Region**.
-- **Private by design.** Chats, memories and keys are encrypted on your Mac. Nothing is sent anywhere except to the AI provider you choose.
-- **Updates itself.** New versions install from inside the app, and your chats and settings are kept.
-
+- Region**.
+- 
 ## Install
 
-1. Download **`Nilo-Ai.dmg`** from the [latest release](https://github.com/dead-user-xoxo/Nilo-Ai/releases/latest).
+1. Download **`Nilo.Ai.dmg`** from the [latest release](https://github.com/dead-user-xoxo/Nilo-Ai/releases/latest).
 2. Open it and drag **Nilo Ai** into **Applications**.
 3. The first time, **right-click Nilo Ai → Open → Open**. If macOS still blocks it, go to **System Settings → Privacy & Security** and click **Open Anyway**. You only need to do this once.
 4. The setup guide walks you through choosing an AI, permissions and voice.
